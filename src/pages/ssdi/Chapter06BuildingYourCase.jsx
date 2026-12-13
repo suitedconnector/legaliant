@@ -75,14 +75,18 @@ export default function Chapter06BuildingYourCase() {
         Why consistency matters more than severity
       </h2>
       <p className="m-0 mb-8">
-        A claims examiner isn't just looking for a scary diagnosis. They're looking for a <em>consistent</em>{' '}
-        story across your medical records, your own statements, and what the people around you describe.
-        If you tell your doctor your pain is a 9 out of 10 but your chart shows you skip follow-ups and
-        your function report says you do yard work most weekends, that inconsistency — fair or not — hurts
-        your case. Going to your appointments, reporting your symptoms honestly and consistently every
-        time, and keeping your own notes on good days and bad days all build the record that eventually
-        speaks for you.
+        A claims examiner isn't just looking for a scary diagnosis. They're looking for a <em>consistent</em> story across your medical records, your own statements, and what the people around you describe.
       </p>
+
+      <div className="bg-amber-50 border-l-4 border-gold p-6 mb-8">
+        <h3 className="font-bold text-navy mb-2">Check Your Clinical Dossier</h3>
+        <p className="text-sm mb-4">
+          Do you have a diagnosis of Spinal Stenosis (Listing 1.15)? Audit your medical file against the four required clinical pillars now.
+        </p>
+        <a href="/ssdi/listing-1-15-auditor" className="inline-block bg-navy text-gold px-6 py-3 rounded-lg font-bold text-sm hover:opacity-90">
+          Run Clinical Auditor
+        </a>
+      </div>
 
       <h2 className="font-serif text-2xl font-bold text-navy m-0 mb-3">What this means this week</h2>
       <p className="m-0 mb-10">

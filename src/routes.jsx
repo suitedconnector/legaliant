@@ -12,6 +12,7 @@ import Chapter08 from './pages/ssdi/Chapter08DeniedAppeals.jsx'
 import Chapter09 from './pages/ssdi/Chapter09WaitingPeriod.jsx'
 import Chapter10 from './pages/ssdi/Chapter10ChoosingHelp.jsx'
 import Chapter11 from './pages/ssdi/Chapter11Checklists.jsx'
+import Auditor115 from './pages/ssdi/Listing115Auditor.jsx'
 
 // Every static path here is prerendered by vite-react-ssg (it has no per-route
 // "prerender" flag; static routes are included by default).
@@ -30,6 +31,7 @@ export const routes = [
       { path: 'do-you-qualify', Component: Chapter04 },
       { path: 'ssdi-vs-ssi', Component: Chapter05 },
       { path: 'building-your-case', Component: Chapter06 },
+      { path: 'listing-1-15-auditor', Component: Auditor115 },
       { path: 'applying-step-by-step', Component: Chapter07 },
       { path: 'denied-appeals', Component: Chapter08 },
       { path: 'waiting-period', Component: Chapter09 },
